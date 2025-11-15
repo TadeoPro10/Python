@@ -1,0 +1,7 @@
+LISTA DE ELEMENTOS
+====================
+
+1. Estudiar Python
+2. Hacer ejercicios
+3. Practicar programación
+4. Leer documentación

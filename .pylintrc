@@ -1,0 +1,16 @@
+[MASTER]
+# Deshabilitar advertencias de importación
+disable=import-error,no-name-in-module
+
+[MESSAGES CONTROL]
+# Deshabilitar mensajes específicos de importación
+disable=import-error,no-name-in-module,import-outside-toplevel
+
+[IMPORTS]
+# Configurar el path de Python para que encuentre las librerías
+init-hook='import sys; sys.path.append(".")'
+
+# Ignorar módulos que no se pueden resolver
+ignored-modules=pandas,matplotlib,numpy
+
+
